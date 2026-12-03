@@ -1,0 +1,2 @@
+# Solo hace falta para la opcion --ia
+openai>=1.0

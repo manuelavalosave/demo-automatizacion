@@ -1,0 +1,11 @@
+id,fecha,asunto,mensaje
+S-001,2026-01-05,Factura duplicada,"Me llegaron dos facturas del mismo pedido, ¿pueden revisar el cobro?"
+S-002,2026-01-05,No puedo entrar,"Urgente: la plataforma marca error de acceso y mi equipo está detenido."
+S-003,2026-01-06,Cotización,"Hola, quisiera saber el precio del plan anual para una oficina pequeña."
+S-004,2026-01-06,Inconforme con la atención,"Es la tercera vez que escribo. Pésimo servicio, estoy muy molesta."
+S-005,2026-01-07,Cambio de horario,"¿Podemos mover nuestra reunión para la próxima semana?"
+S-006,2026-01-07,Reembolso,"Hice un pago de más y quiero el reembolso."
+S-007,2026-01-08,La app falla,"Al guardar aparece un error y no funciona el botón."
+S-008,2026-01-08,Demostración,"Nos interesa una demostración antes de comprar."
+S-009,2026-01-09,Pago y acceso,"Ya hice el pago pero sigo sin acceso."
+S-010,2026-01-09,Gracias,"Solo quería agradecer al equipo por el apoyo."
